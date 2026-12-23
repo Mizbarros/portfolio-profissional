@@ -6,7 +6,7 @@ Portfólio de Mizpá Mariano Barros. Site estático em HTML, CSS e um pequeno Ja
 
 | Caminho | Conteúdo |
 | --- | --- |
-| `index.html` | Página inicial: apresentação, recortes, experiências, projetos, competências, formação e contato |
+| `index.html` | Página inicial: apresentação, projetos, artigo, recortes, competências, experiências, formação e contato |
 | `biblioteca.html` | Todos os documentos dos projetos, por categoria |
 | `projetos/` | Uma página por projeto demonstrativo |
 | `documentos/` | Arquivos originais dos projetos, uma pasta por projeto (lista em `documentos/README.md`) |

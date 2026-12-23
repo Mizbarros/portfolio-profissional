@@ -72,6 +72,7 @@ main:focus{outline:none}
 .temas div:nth-child(-n+2){grid-column:span 3}
 .so-impacto .temas div{background:var(--areia)}
 .temas dt{font:400 1.5rem/1.2 var(--titulo);margin-bottom:12px}
+.nota{margin-top:24px}
 .voltar{margin-top:32px}
 .voltar a{display:inline-block;padding-block:8px}
 
