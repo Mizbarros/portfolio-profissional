@@ -52,10 +52,28 @@ a:hover{text-decoration-thickness:4px}
 .plenaria{display:block;width:100%;height:auto;max-height:740px}
 .plenaria.deitada{display:none}
 
-.areas{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px}
-.areas li{grid-column:span 5;padding:clamp(28px,3.5vw,48px);border-radius:20px;background:var(--areia)}
-.areas li:nth-child(4n+1),.areas li:nth-child(4n){grid-column:span 7;background:var(--pessego)}
-.areas h3{font-size:clamp(1.6rem,2.4vw,2.1rem);margin-bottom:16px}
+/* Recortes: o atributo data-recorte em <html> define o que aparece */
+[data-recorte=geral] :is(.so-institucional,.so-impacto),
+[data-recorte=institucional] :is(.so-geral,.so-impacto),
+[data-recorte=impacto] :is(.so-geral,.so-institucional,.menos-impacto){display:none}
+[data-recorte=institucional] .tema-institucional,
+[data-recorte=impacto] .tema-impacto{order:-1}
+[data-recorte=institucional] .tema-impacto{order:1}
+main:focus{outline:none}
+
+.recortes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.recortes>li{display:flex;flex-direction:column;align-items:flex-start;padding:clamp(28px,4vw,56px);border-radius:20px;background:var(--pessego)}
+.recortes>li+li{background:var(--areia)}
+.recortes h3{font-size:clamp(1.75rem,2.9vw,2.5rem);margin-bottom:28px}
+.recortes ul{margin-bottom:32px;font-size:1.15rem;line-height:1.9}
+.recortes a{margin-top:auto;padding-block:8px;font-weight:600}
+.temas{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+.temas div{grid-column:span 2;padding:clamp(24px,2.6vw,36px);border-radius:20px;background:var(--pessego)}
+.temas div:nth-child(-n+2){grid-column:span 3}
+.so-impacto .temas div{background:var(--areia)}
+.temas dt{font:400 1.5rem/1.2 var(--titulo);margin-bottom:12px}
+.voltar{margin-top:32px}
+.voltar a{display:inline-block;padding-block:8px}
 
 .percurso li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,5fr);gap:12px 40px;padding-block:36px;border-top:1px solid var(--areia)}
 .percurso li:last-child{border-bottom:1px solid var(--areia)}
@@ -69,7 +87,7 @@ a:hover{text-decoration-thickness:4px}
 .encontros h3{margin-top:8px}
 
 .formacao{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px clamp(40px,7vw,112px)}
-.formacao li+li{margin-top:24px}
+.formacao ul{display:flex;flex-direction:column;gap:24px}
 .formacao h3{margin-bottom:24px}
 .formacao .graus strong{display:block;font:400 1.5rem/1.25 var(--titulo)}
 .formacao .cursos strong{display:block;font-weight:600;line-height:1.4}
@@ -91,7 +109,8 @@ a:hover{text-decoration-thickness:4px}
   .abertura .texto{padding-block:32px 8px}
   .plenaria.em-pe{display:none}
   .plenaria.deitada{display:block}
-  .areas li:nth-child(n){grid-column:1/-1}
+  .temas div:nth-child(n){grid-column:1/-1}
+  .recortes{grid-template-columns:minmax(0,1fr)}
   .percurso li{grid-template-columns:minmax(0,1fr)}
   .encontros ol{grid-template-columns:minmax(0,1fr)}
 }

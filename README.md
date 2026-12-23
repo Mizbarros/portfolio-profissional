@@ -17,3 +17,15 @@ As cores ficam em variáveis no início de `styles.css`; a ilustração em `inde
 
 - Tipografia: Young Serif nos títulos, Figtree no texto (ambas OFL, em `assets/fonts`).
 - Contraste: o coral não tem contraste para texto pequeno sobre off-white. Por isso os links usam texto grafite com sublinhado coral, e os botões, texto branco em negrito a partir de 19px.
+
+## Links por recorte
+
+A mesma página tem três versões, escolhidas pelo final do endereço:
+
+| Final do link | Para quais vagas |
+| --- | --- |
+| (nenhum) ou `#inicio` | Visão geral |
+| `#institucional` | Projetos e relações institucionais |
+| `#impacto` | Gestão e impacto social |
+
+No HTML, as classes `so-geral`, `so-institucional` e `so-impacto` marcam o que aparece em cada versão.
