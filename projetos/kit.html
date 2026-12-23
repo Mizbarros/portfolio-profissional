@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kit de Gestão e Monitoramento: acompanhamento de projetos sociais</title>
-<meta name="claude:search" content="Página do projeto Kit de Gestão e Monitoramento, uma proposta autoral simulada do portfólio de Mizpá Mariano Barros. Reúne resumo, problema, objetivos, metodologia, entregáveis e ferramentas técnicas, com versão em PDF.">
-<meta name="description" content="Kit de Gestão e Monitoramento, proposta autoral simulada de Mizpá Mariano Barros.">
-<meta property="og:title" content="Kit de Gestão e Monitoramento: acompanhamento de projetos sociais">
-<meta property="og:description" content="Kit de Gestão e Monitoramento, proposta autoral simulada de Mizpá Mariano Barros.">
+<title>Kit de Gestão e Monitoramento: ferramentas para projetos sociais</title>
+<meta name="claude:search" content="Página do projeto Kit de Gestão e Monitoramento, um projeto autoral e simulado do portfólio de Mizpá Mariano Barros. Reúne motivação, justificativa, objetivos, metodologia, indicadores, imagens dos documentos e arquivos para abrir ou baixar.">
+<meta name="description" content="Kit de Gestão e Monitoramento, projeto autoral e simulado de Mizpá Mariano Barros.">
+<meta property="og:title" content="Kit de Gestão e Monitoramento: ferramentas para projetos sociais">
+<meta property="og:description" content="Kit de Gestão e Monitoramento, projeto autoral e simulado de Mizpá Mariano Barros.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta name="theme-color" content="#F7F2EB">
@@ -32,87 +32,108 @@
 <main id="conteudo" class="projeto">
   <div class="miolo">
     <header class="capa">
-      <p class="selo">Proposta autoral simulada</p>
+      <p class="selo">Projeto autoral e simulado</p>
       <h1>Kit de Gestão e Monitoramento</h1>
-      <p class="sub">Acompanhamento de projetos sociais</p>
-      <p class="lide">Sistema de indicadores e planilha em Excel que mostram à coordenação onde agir e ao financiador o que foi entregue. O exemplo usa o projeto TRILHAS, com dados de execução fictícios.</p>
-      <p class="acoes tela"><a class="botao" href="../documentos/pdf/kit.pdf">Abrir PDF</a> <a href="../index.html#projetos">Todos os projetos</a></p>
+      <p class="sub">Ferramentas para organizar, acompanhar e avaliar projetos sociais</p>
+      <p class="categoria">Gestão de projetos | Monitoramento e avaliação | Ferramentas técnicas | Gestão orientada a resultados</p>
+      <p class="lide">Conjunto de planilhas integradas, criado com base no projeto <a href="trilhas.html">TRILHAS</a>, para coordenação, análise de projetos, monitoramento e prestação de contas.</p>
+      <p class="acoes tela"><a class="botao" href="../documentos/kit/Manual_de_Utilizacao_do_Kit.pdf">Abrir manual do kit</a> <a href="#documentos">Ver todos os documentos</a></p>
     </header>
-    <p class="aviso">Este projeto é um exercício autoral de planejamento. Não foi executado nem financiado. Números, metas e parcerias são simulados.</p>
+    <p class="aviso"><strong>Projeto autoral e simulado — desenvolvido para demonstração de competências técnicas.</strong> Não foi executado nem financiado. As metas são planejadas, e não há resultados realizados.</p>
     <section class="bloco">
-      <h2>Problema</h2>
+      <h2>Motivação</h2>
       <div>
-<p>Contar matrículas não prova resultado. Encaminhar um jovem para uma vaga não significa contratação, e contratação não significa permanência. O sistema mede cada etapa em separado.</p>
+<p>Um bom projeto depende do desenho inicial e também da capacidade de acompanhar atividades, recursos, riscos e resultados. O kit mostra como instrumentos simples e integrados ajudam a decidir e a prestar contas.</p>
+      </div>
+    </section>
+    <section class="bloco">
+      <h2>Justificativa</h2>
+      <div>
+<p>Sem instrumentos padronizados, fica difícil perceber desvios, acompanhar metas e produzir informação confiável para financiadores. O kit reúne planejamento e controle em um só sistema, com fórmulas, indicadores e gráficos.</p>
       </div>
     </section>
     <section class="bloco">
       <h2>Objetivos</h2>
       <div>
 <ul class="lista">
-  <li>Medir cada etapa do percurso com fórmula, meta e fonte definidas</li>
-  <li>Avisar a equipe a tempo de corrigir atrasos e evitar evasão</li>
-  <li>Comparar metas, gastos e riscos na prestação de contas</li>
+  <li>Dar uma única origem a cada dado, sem registro repetido</li>
+  <li>Avisar a equipe a tempo de corrigir atrasos e gastos fora do previsto</li>
+  <li>Comparar metas, execução e riscos na prestação de contas</li>
 </ul>
       </div>
     </section>
-    <section class="bloco">
-      <h2>Indicadores</h2>
+    <section class="bloco" id="dashboard">
+      <h2>Dashboard de monitoramento</h2>
       <div>
-<table>
-  <caption>Quadro de indicadores do TRILHAS</caption>
-  <thead><tr><th scope="col">Indicador</th><th scope="col">Cálculo</th><th scope="col">Meta</th><th scope="col">Fonte</th><th scope="col">Frequência</th></tr></thead>
+<div class="lado"><figure><a href="../assets/previews/kit-dashboard.webp"><img src="../assets/previews/kit-dashboard.webp" width="1174" height="1620" loading="lazy" alt="Painel com indicadores físicos, financeiros e de resultado, tabela de metas e quatro gráficos."></a><figcaption>Imagem gerada a partir da própria planilha. Os resultados aparecem zerados porque o projeto não foi executado.</figcaption></figure><div><p>O painel mostra matrículas, frequência, conclusão, gastos, trajetórias e parcerias. Permite filtrar por período e por eixo.</p>
+<p>Os participantes entram apenas por código. Nomes e documentos ficam fora da planilha.</p><table>
+  <caption>Sinal de cada meta</caption>
+  <thead><tr><th scope="col">Sinal</th><th scope="col">Regra</th></tr></thead>
   <tbody>
-    <tr><th scope="row">Frequência média</th><td data-l="Cálculo">Presenças ÷ presenças possíveis</td><td data-l="Meta">75% ou mais</td><td data-l="Fonte">Lista de presença</td><td data-l="Frequência">Mensal</td></tr>
-    <tr><th scope="row">Taxa de conclusão</th><td data-l="Cálculo">Concluintes ÷ matriculados</td><td data-l="Meta">75% (180 jovens)</td><td data-l="Fonte">Registro de participantes</td><td data-l="Frequência">Por ciclo</td></tr>
-    <tr><th scope="row">Evolução de competências</th><td data-l="Cálculo">Concluintes com nota final maior que a inicial ÷ concluintes avaliados</td><td data-l="Meta">80% (144 jovens)</td><td data-l="Fonte">Avaliação inicial e final</td><td data-l="Frequência">Início e fim</td></tr>
-    <tr><th scope="row">Planos individuais</th><td data-l="Cálculo">Planos elaborados ÷ matriculados</td><td data-l="Meta">90% (216 jovens)</td><td data-l="Fonte">Ficha de mentoria</td><td data-l="Frequência">Trimestral</td></tr>
-    <tr><th scope="row">Trajetórias fortalecidas</th><td data-l="Cálculo">Jovens que cumprem ao menos um dos critérios abaixo</td><td data-l="Meta">90 jovens</td><td data-l="Fonte">Comprovante e entrevista</td><td data-l="Frequência">Final e 6 meses depois</td></tr>
+    <tr><th scope="row">Dentro da meta</th><td data-l="Regra">95% ou mais da meta do período</td></tr>
+    <tr><th scope="row">Atenção</th><td data-l="Regra">De 80% a 94%</td></tr>
+    <tr><th scope="row">Abaixo da meta</th><td data-l="Regra">Menos de 80%</td></tr>
   </tbody>
-</table>
-<p>A trajetória é considerada fortalecida quando o jovem comprova, após a formação, ao menos uma destas situações:</p>
-<ul class="lista">
-  <li>Retomada dos estudos ou matrícula em novo curso</li>
-  <li>Ingresso em aprendizagem, estágio ou emprego formal</li>
-  <li>Atividade própria de geração de renda em funcionamento</li>
+</table></div></div>
+      </div>
+    </section>
+    <section class="larga" id="planilha">
+      <h2>Planilha de gestão</h2>
+<div class="galeria"><figure><a href="../assets/previews/kit-planilha-cronograma.webp"><img src="../assets/previews/kit-planilha-cronograma.webp" width="1500" height="942" loading="lazy" alt="Aba de cronograma da planilha de gestão, com atividades, execução prevista e Gantt de 18 meses."></a><figcaption>Cronograma físico, com diferença entre planejado e executado.</figcaption></figure><figure><a href="../assets/previews/kit-planilha-orcamento.webp"><img src="../assets/previews/kit-planilha-orcamento.webp" width="1500" height="665" loading="lazy" alt="Aba de resumo orçamentário com dez categorias, valor previsto, realizado, saldo e situação."></a><figcaption>Controle orçamentário por categoria, antes dos lançamentos.</figcaption></figure></div>
+    </section>
+    <section class="larga" id="matrizes">
+      <h2>Teoria da Mudança e parcerias</h2>
+<div class="galeria"><figure><a href="../assets/previews/kit-teoria-da-mudanca.webp"><img src="../assets/previews/kit-teoria-da-mudanca.webp" width="1314" height="1111" loading="lazy" alt="Diagrama da Teoria da Mudança montado na planilha."></a><figcaption>O diagrama se atualiza quando a matriz é editada.</figcaption></figure><figure><a href="../assets/previews/kit-matriz-parcerias.webp"><img src="../assets/previews/kit-matriz-parcerias.webp" width="1500" height="807" loading="lazy" alt="Matriz de influência e interesse dos parceiros, com contagem por quadrante."></a><figcaption>Quinze perfis de parceiros a prospectar. Nenhum é parceiro real.</figcaption></figure></div>
+    </section>
+    <section class="bloco" id="metodologia">
+      <h2>Como as ferramentas se conectam</h2>
+      <div>
+<p>As planilhas trocam dados por cópia de valores, sem macros e sem vínculos que podem se romper.</p><dl class="decisoes">
+<div><dt>Planilha de gestão</dt><dd>Recebe pagamentos, atividades, entregas e riscos, e envia os dados ao dashboard.</dd></div>
+<div><dt>Matriz de parcerias</dt><dd>Registra contatos e compromissos, e informa a situação dos parceiros.</dd></div>
+<div><dt>Dashboard</dt><dd>Reúne tudo, compara com as metas e gera os resultados do período.</dd></div>
+<div><dt>Marco Lógico</dt><dd>Recebe os resultados e mostra o alcance de cada objetivo.</dd></div>
+</dl><h3>Fechamento mensal em cinco dias úteis</h3><ul class="lista">
+  <li>Conferir presenças, atividades e pagamentos</li>
+  <li>Atualizar execução, entregas, parceiros e riscos</li>
+  <li>Atualizar participantes e copiar os dados para o dashboard</li>
+  <li>Analisar desvios e definir medidas</li>
+  <li>Registrar decisões e arquivar a versão do mês</li>
+</ul>
+      </div>
+    </section>
+    <section class="bloco" id="documentos">
+      <h2>Documentos</h2>
+      <div>
+<ul class="documentos">
+  <li id="doc-manual"><div><h3>Manual de utilização</h3><p>Configuração, rotina mensal, leitura dos alertas e proteção de dados.</p></div><p class="acoes"><a href="../documentos/kit/Manual_de_Utilizacao_do_Kit.pdf">Abrir<span class="oculto"> Manual de utilização</span></a> <a href="../documentos/kit/Manual_de_Utilizacao_do_Kit.pdf" download>Baixar<span class="oculto"> Manual de utilização</span></a> <small>PDF, 125 KB</small></p></li>
+  <li id="doc-gestao"><div><h3>Planilha de gestão do projeto</h3><p>Treze abas: plano de trabalho, cronograma, orçamento, fluxo financeiro, entregas e riscos.</p></div><p class="acoes"><a href="../documentos/trilhas/Planilha_Gestao_TRILHAS.xlsx" download>Baixar<span class="oculto"> Planilha de gestão do projeto</span></a> <small>Excel, 109 KB</small></p></li>
+  <li id="doc-dashboard"><div><h3>Dashboard de monitoramento e avaliação</h3><p>Indicadores, metas por trimestre, alertas e gráficos.</p></div><p class="acoes"><a href="../documentos/trilhas/Dashboard_Monitoramento_TRILHAS.xlsx" download>Baixar<span class="oculto"> Dashboard de monitoramento e avaliação</span></a> <small>Excel, 46 KB</small></p></li>
+  <li id="doc-marco"><div><h3>Marco Lógico</h3><p>Objetivos, metas e resultados importados do dashboard.</p></div><p class="acoes"><a href="../documentos/trilhas/Marco_Logico_TRILHAS.xlsx" download>Baixar<span class="oculto"> Marco Lógico</span></a> <small>Excel, 10 KB</small></p></li>
+  <li id="doc-parcerias"><div><h3>Matriz de stakeholders e parcerias</h3><p>Cadastro, etapas de relacionamento, reuniões e compromissos.</p></div><p class="acoes"><a href="../documentos/kit/Matriz_Stakeholders_Parcerias.xlsx" download>Baixar<span class="oculto"> Matriz de stakeholders e parcerias</span></a> <small>Excel, 33 KB</small></p></li>
+  <li id="doc-teoria"><div><h3>Matriz de Teoria da Mudança</h3><p>Relação entre problema, atividades e mudança, com diagrama.</p></div><p class="acoes"><a href="../documentos/kit/Matriz_Teoria_da_Mudanca.xlsx" download>Baixar<span class="oculto"> Matriz de Teoria da Mudança</span></a> <small>Excel, 12 KB</small></p></li>
 </ul>
       </div>
     </section>
     <section class="bloco">
-      <h2>Metodologia</h2>
+      <h2>Limites</h2>
       <div>
-<dl class="decisoes">
-<div><dt>Entrada</dt><dd>Questionário, diagnóstico de competências e situação escolar formam a linha de base.</dd></div>
-<div><dt>Todo mês</dt><dd>A equipe revisa a frequência e inicia busca ativa com quem está abaixo de 75%.</dd></div>
-<div><dt>A cada trimestre</dt><dd>A coordenação compara metas, gastos e riscos, e informa o financiador.</dd></div>
-<div><dt>Mês 9</dt><dd>O relatório intermediário indica o que ajustar.</dd></div>
-<div><dt>Mês 18</dt><dd>A avaliação final compara a entrada e a saída de cada jovem.</dd></div>
-<div><dt>Seis meses depois</dt><dd>Um novo contato verifica se as trajetórias se mantiveram.</dd></div>
-</dl>
+<p>O kit não substitui sistema contábil, parecer jurídico nem avaliação de impacto. Comparar antes e depois mostra mudança, mas não prova que o programa a causou.</p>
       </div>
     </section>
     <section class="bloco">
-      <h2>Entregáveis e ferramentas técnicas</h2>
+      <h2>Competências demonstradas</h2>
       <div>
-<p>A planilha reúne sete módulos. Ao escolher o mês de referência, o painel recalcula metas, gastos e alertas de atraso.</p>
-<ul class="lista">
-  <li>Plano de trabalho</li>
-  <li>Orçamento</li>
-  <li>Indicadores</li>
-  <li>Riscos</li>
-  <li>Matriz de partes interessadas</li>
-  <li>Marco Lógico</li>
-  <li>Painel de resultados</li>
-</ul>
-<p class="tela"><a href="../index.html#contato">Solicitar a planilha</a></p>
+<p>Gestão de projetos, Excel, indicadores, monitoramento e avaliação, gestão financeira, análise de dados, controle de execução, prestação de contas e elaboração de relatórios.</p>
       </div>
     </section>
     <section class="bloco">
-      <h2>Limite assumido</h2>
+      <h2>Relação com minha trajetória</h2>
       <div>
-<p>Comparar antes e depois mostra mudança, mas não prova que o programa a causou. Uma avaliação de impacto exigiria grupo de comparação e amostra adequada.</p>
+<p>As ferramentas organizam tarefas que conheço da <a href="../index.html#gestao">organização de eventos e da articulação social</a>: definir cronograma, contatar parceiros e acompanhar a execução.</p>
       </div>
     </section>
-    <nav class="outros tela" aria-label="Outros projetos"><h2>Outros projetos</h2><p><a href="trilhas.html">TRILHAS</a> <a href="conexao.html">CONEXÃO</a></p></nav>
+    <nav class="outros tela" aria-label="Outros projetos"><h2>Outros projetos</h2><p><a href="trilhas.html">TRILHAS</a> <a href="conexao.html">CONEXÃO</a> <a href="../index.html#projetos">Todos os projetos</a></p></nav>
   </div>
 </main>
 <footer class="rodape"><div class="miolo">Mizpá Mariano Barros, 2026</div></footer>

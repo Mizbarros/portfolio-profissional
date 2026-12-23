@@ -8,8 +8,8 @@ Portfólio de Mizpá Mariano Barros. Site estático em HTML, CSS e um pequeno Ja
 | --- | --- |
 | `index.html` | Página inicial: perfil, recortes, experiências, projetos, competências, formação e contato |
 | `projetos/` | Uma página por projeto demonstrativo |
-| `documentos/pdf/` | PDFs dos projetos |
-| `documentos/apresentacoes/`, `documentos/imagens/` | Espaço para apresentações e imagens |
+| `documentos/` | Arquivos originais dos projetos, uma pasta por projeto (lista em `documentos/README.md`) |
+| `assets/previews/` | Imagens geradas a partir dos próprios documentos |
 | `styles.css` | Identidade visual e componentes de todas as páginas |
 | `recortes.js` | Troca de recorte e ordem das seções |
 | `assets/fonts/` | Fontes e licenças (OFL) |
@@ -53,8 +53,8 @@ As cores ficam em variáveis no início de `styles.css`; a ilustração em `inde
 
 ### Componentes reutilizáveis
 
-`botao`, `selo`, `lide`, `lista`, `dupla` (título e texto lado a lado), `bloco` (seção de projeto), `decisoes` (termo e explicação), `linha` (marcos no tempo) e tabelas. No celular, as tabelas viram listas usando o atributo `data-l` de cada célula.
+`botao`, `selo`, `lide`, `lista`, `dupla` (título e texto lado a lado), `bloco` (seção de projeto), `decisoes` (termo e explicação), `documentos` (arquivos para abrir ou baixar), `galeria` (prévias lado a lado), `ligacoes` (experiência ligada a projetos) e tabelas. No celular, as tabelas viram listas usando o atributo `data-l` de cada célula.
 
-## Atualizar um PDF
+## Atualizar um documento
 
-Abra a página do projeto no Chrome, use **Imprimir > Salvar como PDF** com gráficos de segundo plano ativados e substitua o arquivo em `documentos/pdf/`. O estilo de impressão já está pronto.
+Substitua o arquivo em `documentos/`, com o mesmo nome. Se a figura mudar, atualize também a imagem em `assets/previews/`.
