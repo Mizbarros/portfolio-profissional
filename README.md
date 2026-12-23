@@ -1,6 +1,39 @@
 # portfolio-profissional
 
-Site estático (HTML e CSS, sem build). Abra `index.html` no navegador ou rode `python3 -m http.server`.
+Portfólio de Mizpá Mariano Barros. Site estático em HTML, CSS e um pequeno JavaScript, sem etapa de build.
+
+## Estrutura
+
+| Caminho | Conteúdo |
+| --- | --- |
+| `index.html` | Página inicial: perfil, recortes, experiências, projetos, competências, formação e contato |
+| `projetos/` | Uma página por projeto demonstrativo |
+| `documentos/pdf/` | PDFs dos projetos |
+| `documentos/apresentacoes/`, `documentos/imagens/` | Espaço para apresentações e imagens |
+| `styles.css` | Identidade visual e componentes de todas as páginas |
+| `recortes.js` | Troca de recorte e ordem das seções |
+| `assets/fonts/` | Fontes e licenças (OFL) |
+
+Para ver no computador, rode `python3 -m http.server` nesta pasta e abra `http://localhost:8000`.
+
+## Publicar no GitHub Pages
+
+1. Junte esta branch à `main` (pull request ou merge).
+2. No plano gratuito, deixe o repositório público: **Settings > General > Danger Zone > Change visibility**.
+3. Em **Settings > Pages**, escolha **Deploy from a branch**, a branch `main` e a pasta `/ (root)`. Salve.
+4. Em alguns minutos o site abre em `https://mizbarros.github.io/portfolio-profissional/`.
+
+Cada novo envio à `main` atualiza o site.
+
+## Links por recorte
+
+| Final do link | Para quais vagas |
+| --- | --- |
+| (nenhum) ou `#inicio` | Visão geral |
+| `#institucional` | Projetos e relações institucionais |
+| `#impacto` | Gestão e impacto social |
+
+As classes `so-geral`, `so-institucional` e `so-impacto` marcam o que aparece em cada versão. A ordem das seções fica no início de `recortes.js`.
 
 ## Identidade visual
 
@@ -13,19 +46,15 @@ Site estático (HTML e CSS, sem build). Abra `index.html` no navegador ou rode `
 | Rosa pêssego | `#E9B7A5` | Fundo de cards e seções |
 | Areia | `#D8C1A1` | Fundo de cards e seções |
 
-As cores ficam em variáveis no início de `styles.css`; a ilustração em `index.html` usa os mesmos valores.
+As cores ficam em variáveis no início de `styles.css`; a ilustração em `index.html` e o `favicon.svg` usam os mesmos valores.
 
-- Tipografia: Young Serif nos títulos, Figtree no texto (ambas OFL, em `assets/fonts`).
+- Tipografia: Young Serif nos títulos, Figtree no texto.
 - Contraste: o coral não tem contraste para texto pequeno sobre off-white. Por isso os links usam texto grafite com sublinhado coral, e os botões, texto branco em negrito a partir de 19px.
 
-## Links por recorte
+### Componentes reutilizáveis
 
-A mesma página tem três versões, escolhidas pelo final do endereço:
+`botao`, `selo`, `lide`, `lista`, `dupla` (título e texto lado a lado), `bloco` (seção de projeto), `decisoes` (termo e explicação), `linha` (marcos no tempo) e tabelas. No celular, as tabelas viram listas usando o atributo `data-l` de cada célula.
 
-| Final do link | Para quais vagas |
-| --- | --- |
-| (nenhum) ou `#inicio` | Visão geral |
-| `#institucional` | Projetos e relações institucionais |
-| `#impacto` | Gestão e impacto social |
+## Atualizar um PDF
 
-No HTML, as classes `so-geral`, `so-institucional` e `so-impacto` marcam o que aparece em cada versão.
+Abra a página do projeto no Chrome, use **Imprimir > Salvar como PDF** com gráficos de segundo plano ativados e substitua o arquivo em `documentos/pdf/`. O estilo de impressão já está pronto.
