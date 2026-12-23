@@ -37,6 +37,7 @@ Cada arquivo existe em um único lugar. Os nomes são os mesmos citados dentro d
 | `Manual_de_Utilizacao_do_Kit.pdf` | Configuração, rotina e integração |
 | `Matriz_Stakeholders_Parcerias.xlsx` | Parceiros, reuniões e compromissos |
 | `Matriz_Teoria_da_Mudanca.xlsx` | Matriz, relação causal e diagrama |
+| `Exemplo_Ficticio_Planejado_Realizado_TRILHAS.xlsx` | Cópia da planilha de gestão com seis meses de **dados fictícios** |
 
 O Kit usa também o marco lógico, a planilha de gestão e o dashboard guardados em `trilhas/`.
 
@@ -46,3 +47,9 @@ O Kit usa também o marco lógico, a planilha de gestão e o dashboard guardados
 |---|---|
 | `Apresentacao_Executiva_EDUCACAO_QUE_TRANSFORMA.pdf` | Permanência escolar |
 | `Apresentacao_Executiva_PRIMEIRO_PASSO.pdf` | Inclusão econômica juvenil |
+
+## `curriculo/`
+
+| Arquivo | Conteúdo |
+|---|---|
+| `Curriculo_Mizpa_Mariano_Barros.pdf` | Currículo, sem telefone |
