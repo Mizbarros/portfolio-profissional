@@ -17,7 +17,3 @@ As cores ficam em variáveis no início de `styles.css`; a ilustração em `inde
 
 - Tipografia: Young Serif nos títulos, Figtree no texto (ambas OFL, em `assets/fonts`).
 - Contraste: o coral não tem contraste para texto pequeno sobre off-white. Por isso os links usam texto grafite com sublinhado coral, e os botões, texto branco em negrito a partir de 19px.
-
-## Antes de publicar
-
-Preencher e-mail e LinkedIn na seção `#contato` de `index.html`.

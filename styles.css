@@ -81,6 +81,8 @@ a:hover{text-decoration-thickness:4px}
 .contato h2{margin-bottom:24px;font-size:clamp(2.3rem,4.6vw,4rem)}
 .contato dl{display:grid;gap:20px}
 .contato dt{font-weight:600}
+.contato dd a{display:inline-block;margin-top:8px}
+.contato dd a:not(.botao){padding-block:6px}
 .rodape{padding:28px var(--margem)}
 
 @media(max-width:820px){
