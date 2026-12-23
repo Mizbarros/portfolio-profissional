@@ -53,7 +53,7 @@ As cores ficam em variáveis no início de `styles.css`; a ilustração em `inde
 
 ### Componentes reutilizáveis
 
-`botao`, `selo`, `lide`, `lista`, `dupla` (título e texto lado a lado), `bloco` (seção de projeto), `decisoes` (termo e explicação), `documentos` (arquivos para abrir ou baixar), `galeria` (prévias lado a lado), `ligacoes` (experiência ligada a projetos) e tabelas. No celular, as tabelas viram listas usando o atributo `data-l` de cada célula.
+`botao`, `selo`, `lide`, `lista`, `dupla` (título e texto lado a lado), `bloco` (seção de projeto), `decisoes` (termo e explicação), `documentos` (arquivos para abrir ou baixar), `galeria` (prévias lado a lado) e tabelas. No celular, as tabelas viram listas usando o atributo `data-l` de cada célula.
 
 ## Atualizar um documento
 

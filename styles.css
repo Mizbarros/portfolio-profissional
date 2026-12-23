@@ -167,7 +167,7 @@ tbody th,.total td{font-weight:600}
 .contato dd a:not(.botao){padding-block:6px}
 .rodape{padding:28px var(--margem)}
 
-/* Prévias, documentos e ligações entre experiências e projetos */
+/* Prévias e documentos */
 .oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 small,.fonte{font-size:.95rem}
 .categoria{margin-top:14px;font-weight:600}
@@ -190,17 +190,11 @@ figcaption{margin-top:12px;font-size:.95rem;max-width:70ch}
 .bloco .documentos h3{margin:0 0 4px}
 .documentos .acoes{gap:4px 20px}
 .documentos .acoes a,.propostas .acoes a{padding-block:10px;font-weight:600}
-.ligacoes{margin-top:56px;padding-top:24px;border-top:1px solid var(--rosa)}
-.ligacoes ul{display:flex;flex-wrap:wrap;gap:4px 40px;margin-top:12px}
-.ligacoes a{display:inline-block;padding-block:10px;font-weight:600}
-.ligacoes span{margin-left:6px}
 .ponte{margin:32px 0 24px}
 .propostas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(32px,4vw,56px)}
 .propostas img{display:block;width:100%;height:auto;border-radius:14px;margin-bottom:20px}
 .propostas h4{margin:0;font:400 1.6rem/1.2 var(--titulo)}
 .propostas .sub{margin:6px 0 12px}
-.aplicada{margin-top:18px}
-.aplicada a{display:inline-block;padding-block:8px}
 
 @media(max-width:820px){
   .topo nav{gap:0 16px}
