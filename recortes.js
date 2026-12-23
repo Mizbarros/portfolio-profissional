@@ -1,9 +1,9 @@
 // Links por recorte: #institucional e #impacto adaptam a página; #inicio volta à visão geral.
 {
   const ordem = {
-    geral: ['pesquisa', 'advocacy', 'gestao', 'projetos'],
-    institucional: ['advocacy', 'pesquisa', 'projetos', 'gestao'],
-    impacto: ['projetos', 'gestao', 'advocacy', 'pesquisa'],
+    geral: ['experiencias', 'pesquisa', 'projetos'],
+    institucional: ['experiencias', 'pesquisa', 'projetos'],
+    impacto: ['projetos', 'experiencias', 'pesquisa'],
   };
   const primeiroProjeto = { geral: 'trilhas', institucional: 'conexao', impacto: 'trilhas' };
   const el = id => document.getElementById(id);

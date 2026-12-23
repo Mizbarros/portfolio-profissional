@@ -12,6 +12,7 @@ Portfólio de Mizpá Mariano Barros. Site estático em HTML, CSS e um pequeno Ja
 | `documentos/` | Arquivos originais dos projetos, uma pasta por projeto (lista em `documentos/README.md`) |
 | `documentos/curriculo/` | Currículo em PDF, sem telefone |
 | `assets/compartilhar.png` | Imagem que aparece ao compartilhar o link |
+| `assets/logos/` | Logotipos das instituições, com fundo transparente. Pertencem a cada instituição |
 | `assets/previews/` | Imagens geradas a partir dos próprios documentos |
 | `styles.css` | Identidade visual e componentes de todas as páginas |
 | `recortes.js` | Troca de recorte e ordem das seções |
@@ -56,7 +57,7 @@ As cores ficam em variáveis no início de `styles.css`; a ilustração em `inde
 
 ### Componentes reutilizáveis
 
-`botao`, `selo`, `lide`, `lista`, `dupla` (título e texto lado a lado), `bloco` (seção de projeto), `experiencia` (ficha por instituição), `fatos` (números do projeto), `indice` (menu interno), `faixa` (destaque), `parte` (subseção), `exemplo` (dados fictícios), `decisoes` (termo e explicação), `documentos` (arquivos para abrir ou baixar), `galeria` (prévias lado a lado) e tabelas. No celular, as tabelas viram listas usando o atributo `data-l` de cada célula.
+`botao`, `selo`, `lide`, `lista`, `dupla` (título e texto lado a lado), `bloco` (seção de projeto), `logos` (instituições da trajetória), `fatos` (números do projeto), `indice` (menu interno), `faixa` (destaque), `parte` (subseção), `exemplo` (dados fictícios), `decisoes` (termo e explicação), `documentos` (arquivos para abrir ou baixar), `galeria` (prévias lado a lado) e tabelas. No celular, as tabelas viram listas usando o atributo `data-l` de cada célula.
 
 ## Atualizar um documento
 
