@@ -6,7 +6,7 @@ Portfólio de Mizpá Mariano Barros. Site estático em HTML, CSS e um pequeno Ja
 
 | Caminho | Conteúdo |
 | --- | --- |
-| `index.html` | Página inicial: apresentação, projetos, artigo, recortes, competências, experiências, formação e contato |
+| `index.html` | Página inicial: apresentação, recortes, projetos, artigo, competências, experiências, formação e contato |
 | `biblioteca.html` | Todos os documentos dos projetos, por categoria |
 | `projetos/` | Uma página por projeto demonstrativo |
 | `documentos/` | Arquivos originais dos projetos, uma pasta por projeto (lista em `documentos/README.md`) |
@@ -15,7 +15,7 @@ Portfólio de Mizpá Mariano Barros. Site estático em HTML, CSS e um pequeno Ja
 | `assets/logos/` | Logotipos das instituições, com fundo transparente. Pertencem a cada instituição |
 | `assets/previews/` | Imagens geradas a partir dos próprios documentos |
 | `styles.css` | Identidade visual e componentes de todas as páginas |
-| `recortes.js` | Troca de recorte e ordem das seções |
+| `recortes.js` | Troca de recorte e do primeiro projeto |
 | `assets/fonts/` | Fontes e licenças (OFL) |
 
 Para ver no computador, rode `python3 -m http.server` nesta pasta e abra `http://localhost:8000`.
@@ -37,7 +37,7 @@ Cada novo envio à `main` atualiza o site.
 | `#institucional` | Projetos e relações institucionais |
 | `#impacto` | Gestão e impacto social |
 
-As classes `so-geral`, `so-institucional` e `so-impacto` marcam o que aparece em cada versão. A ordem das seções fica no início de `recortes.js`.
+As classes `so-geral`, `so-institucional` e `so-impacto` marcam o que aparece em cada versão. A ordem das seções é a do `index.html`, igual em todos os recortes.
 
 ## Identidade visual
 
