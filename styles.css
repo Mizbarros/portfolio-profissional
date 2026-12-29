@@ -164,6 +164,9 @@ figcaption{margin-top:12px;font-size:.95rem;max-width:70ch}
 .compacta .lide{font-size:1rem}
 #formacao{padding-bottom:var(--respiro)}
 .formacao{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px clamp(32px,6vw,96px)}
+.producoes{margin-top:clamp(32px,4vw,56px)}
+.producoes h3{margin-bottom:8px}
+.producoes .formacao{margin-top:24px}
 .formacao strong{display:block;font:400 1.25rem/1.25 var(--titulo);margin-bottom:4px}
 /* Logos: mesma altura, tom neutro em repouso e cor original ao passar o cursor */
 .logos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px clamp(32px,6vw,96px);}
